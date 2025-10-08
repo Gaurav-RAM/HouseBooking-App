@@ -1,8 +1,7 @@
-package com.example.housebookingapp
+package com.example.housebookingapp.Activity
 
 import android.content.Intent
 import android.os.Bundle
-import android.view.WindowManager
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.WindowCompat
 import com.example.housebookingapp.databinding.ActivitySplashBinding
