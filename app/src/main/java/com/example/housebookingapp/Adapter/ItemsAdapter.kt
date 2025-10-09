@@ -1,9 +1,11 @@
 package com.example.housebookingapp.Adapter
 
+import android.content.Intent
 import android.view.LayoutInflater
 import android.view.ViewGroup
 import androidx.recyclerview.widget.RecyclerView
 import com.bumptech.glide.Glide
+import com.example.housebookingapp.Activity.DetailActivity
 import com.example.housebookingapp.Model.ItemsDomain
 import com.example.housebookingapp.databinding.ViewholderItemBinding
 
@@ -64,7 +66,10 @@ class ItemsAdapter(private val items: ArrayList<ItemsDomain>) :
         }
 
         holder.itemView.setOnClickListener {
-            // handle click if needed
+       val intent= Intent(context, DetailActivity::class.java)
+            intent.putExtra("object",item)
+            context.startActivity(intent)
+
         }
     }
 
